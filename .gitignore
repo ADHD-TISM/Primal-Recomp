@@ -1,0 +1,29 @@
+# Whitelist: only the project's own source is tracked.
+# Never commit game data: the disc, the game image, generated code (gen*/ embed
+# or translate game code), extracted IOP modules, VU1 code snapshots, builds,
+# logs, screenshots.
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/LICENSE
+!/primalrecomp/
+!/recomplauncher.json
+!/launcher/
+/launcher/dist/
+/launcher/__pycache__/
+
+/primalrecomp/*
+!/primalrecomp/NOTES.md
+!/primalrecomp/build.sh
+!/primalrecomp/THIRD_PARTY_LICENSES.txt
+!/primalrecomp/build_trace.sh
+!/primalrecomp/regen.sh
+!/primalrecomp/extra_ee.txt
+!/primalrecomp/vu_recipe.json
+!/primalrecomp/runtime/
+!/primalrecomp/tools/
+!/primalrecomp/gen_vu/
+/primalrecomp/gen_vu/*
+!/primalrecomp/gen_vu/*.pcs
+/primalrecomp/tools/__pycache__/
